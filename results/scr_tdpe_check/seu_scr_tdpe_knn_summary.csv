@@ -1,0 +1,6 @@
+﻿Dataset,Method,Maximum,Mean,Standard deviation,Minimum,Repeats,K,Test size
+seu_scr,TDPE-KNN,97.60%,97.30%,0.30%,97.00%,2,3,0.5
+
+Run,Accuracy
+1,97.00%
+2,97.60%

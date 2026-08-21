@@ -1,0 +1,6 @@
+﻿Dataset,Method,Maximum,Mean,Standard deviation,Minimum,Repeats,K,Test size
+cwru_scr,TDPE-KNN,96.34%,95.87%,0.48%,95.39%,2,3,0.5
+
+Run,Accuracy
+1,95.39%
+2,96.34%

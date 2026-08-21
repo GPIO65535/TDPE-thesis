@@ -1,0 +1,11 @@
+﻿Dataset,Metric,Rows,Columns,Finite
+seu,TDPE,1000,10,True
+seu,AE,1000,10,True
+seu,SE,1000,10,True
+seu,PE,1000,10,True
+seu,DE,1000,10,True
+seu,CRSDE,1000,10,True
+seu,LDE,1000,10,True
+seu,EDE,1000,10,True
+seu,FDivE,1000,10,True
+seu,SCR-TDPE,1000,10,True

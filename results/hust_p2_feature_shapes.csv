@@ -1,0 +1,11 @@
+﻿Dataset,Metric,Rows,Columns,Finite
+hust,TDPE,1000,10,True
+hust,AE,1000,10,True
+hust,SE,1000,10,True
+hust,PE,1000,10,True
+hust,DE,1000,10,True
+hust,CRSDE,1000,10,True
+hust,LDE,1000,10,True
+hust,EDE,1000,10,True
+hust,FDivE,1000,10,True
+hust,SCR-TDPE,1000,10,True

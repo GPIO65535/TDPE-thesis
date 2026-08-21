@@ -1,0 +1,3 @@
+﻿Dataset,Method,Classifier,Maximum,Mean,Standard deviation,Minimum,Repeats,K,Test size,Seed
+seu,TDPE,KNN,97.60%,96.20%,0.75%,94.40%,30,1,0.5,42
+seu,SCR-TDPE,KNN,95.60%,94.10%,0.98%,92.00%,30,1,0.5,42

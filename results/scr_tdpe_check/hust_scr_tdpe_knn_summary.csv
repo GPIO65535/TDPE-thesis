@@ -1,0 +1,6 @@
+﻿Dataset,Method,Maximum,Mean,Standard deviation,Minimum,Repeats,K,Test size
+hust_scr,TDPE-KNN,95.00%,94.20%,0.80%,93.40%,2,3,0.5
+
+Run,Accuracy
+1,93.40%
+2,95.00%

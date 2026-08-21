@@ -1,0 +1,6 @@
+﻿Dataset,Method,Maximum,Mean,Standard deviation,Minimum,Repeats,K,Test size,Seed
+seu,TDPE,97.60%,96.20%,0.75%,94.40%,30,1,0.5,42
+seu,CRSDE,85.60%,81.66%,1.27%,78.80%,30,1,0.5,42
+seu,LDE,86.40%,83.45%,1.41%,81.00%,30,1,0.5,42
+seu,EDE,91.20%,89.14%,1.16%,87.20%,30,1,0.5,42
+seu,FDivE,21.00%,20.33%,0.39%,19.20%,30,1,0.5,42

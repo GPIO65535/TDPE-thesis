@@ -1,0 +1,36 @@
+# Python and local tooling
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# Raw datasets and generated feature bundles
+CWRU-dataset-main/
+HUST-dataset/
+SEU-datasets-master/
+processed/
+models/
+*.npz
+*.mat
+*.xls
+*.xlsx
+*.csv~
+
+# Local scratch and generated caches
+tmp/
+.pdf_text/
+.pnpm-store/
+.dsh-vision-toolkit/
+.idea/
+.vs/
+
+# Large/generated visual artifacts
+section3_results/*.png
+figures/
+
+# Local reports and unrelated workspace materials
+build_course_report.py
+channel_point_counts/
+docs/
+*.pdf
